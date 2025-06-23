@@ -1,0 +1,16 @@
+site_name: TestSite
+
+nav:
+  - API Reference: reference.md
+
+theme:
+  name: material
+
+plugins:
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            extensions:
+              - griffe-fieldz

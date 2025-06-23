@@ -1,0 +1,7 @@
+[project]
+version = "0.1.0"
+name = "TestProject"
+
+[dependency-groups]
+
+docs = ["mkdocs-material", "mkdocstrings[python]", "griffe-fieldz"]
